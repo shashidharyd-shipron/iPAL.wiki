@@ -9,5 +9,5 @@ Fin-Plan is a data sheet (somewhat like an excel sheet) and contains the financi
 1. Medical Expenses
 
 A row is created for every month and all entries for that day are aggregated and saved. For example,
-For the following 4 entries, a single row is consolidated and updated to look something like:
+An entry for March 4th may look something like this:
 March 4: Rent = 10000, Home Needs = 1556 (details are saved elsewhere), Investment = 0, Insurance = 0, Education = 0, Vehicles/Fuel = 159, Medical = 1200.
