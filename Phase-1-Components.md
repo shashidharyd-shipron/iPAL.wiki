@@ -17,3 +17,6 @@ This component iterates over all objects in SpendEntry and creates rows. For eac
 
 # SpendTable
 This component is a table with header rows corresponding to object keys in SpendEntry component (Date, Time, Category, etc.) It stubs the table and renders SpendRows component, which in turn renders all objects inside of SpendEntry component.
+
+# LandingPage
+This is a landing page component containing header, footer, background image (optional) and other UX elements. It renders the SpendTable component.
